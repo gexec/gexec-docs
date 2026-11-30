@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.2.1](https://github.com/gexec/gexec-docs/compare/v2.2.0...v2.2.1) (2026-11-30)
+
+* **locks:** lock file maintenance ([#133](https://github.com/gexec/gexec-docs/issues/133)) ([d1424ba](https://github.com/gexec/gexec-docs/commit/d1424badd2a2f191fc523a6e4e50a6d6a00e2fae))
+
+### Dependencies
+
+* **mise:** update dependency prek to v0.5.12 ([#132](https://github.com/gexec/gexec-docs/issues/132)) ([4836457](https://github.com/gexec/gexec-docs/commit/483645717aa0756334384b23e88d6a969ea36ab6))
+* **patch:** update dependency postcss to v8.5.34 ([#134](https://github.com/gexec/gexec-docs/issues/134)) ([54e94a9](https://github.com/gexec/gexec-docs/commit/54e94a90e327c4b3e772e40f08fc7426cac1a25e))
+
 ## [2.2.0](https://github.com/gexec/gexec-docs/compare/v2.1.6...v2.2.0) (2026-11-23)
 
 * **locks:** lock file maintenance ([#131](https://github.com/gexec/gexec-docs/issues/131)) ([53ec2b8](https://github.com/gexec/gexec-docs/commit/53ec2b8a7a8d23bea00bc95b2d558294411d9b7c))
