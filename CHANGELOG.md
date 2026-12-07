@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.2.2](https://github.com/gexec/gexec-docs/compare/v2.2.1...v2.2.2) (2026-12-07)
+
+### Dependencies
+
+* **mise:** update dependency hugo to v0.171.0 ([#135](https://github.com/gexec/gexec-docs/issues/135)) ([fb1a975](https://github.com/gexec/gexec-docs/commit/fb1a9753169ffeb3564a2cfb72c65a09a59a582f))
+* **mise:** update dependency hugo to v0.171.1 ([#138](https://github.com/gexec/gexec-docs/issues/138)) ([9ea111d](https://github.com/gexec/gexec-docs/commit/9ea111daac3714129768b42a55fb40bb8bcb3384))
+* **mise:** update dependency prek to v0.6.0 ([#137](https://github.com/gexec/gexec-docs/issues/137)) ([ed05c73](https://github.com/gexec/gexec-docs/commit/ed05c73805b143bd791ab4b2cd1fd56b9f6fe985))
+* **mise:** update dependency prek to v0.6.1 ([#139](https://github.com/gexec/gexec-docs/issues/139)) ([0c7922c](https://github.com/gexec/gexec-docs/commit/0c7922c2952fee7da85059e0f72cfa26da4c142a))
+* **patch:** update dependency autoprefixer to v10.7.1 ([#136](https://github.com/gexec/gexec-docs/issues/136)) ([37b4b74](https://github.com/gexec/gexec-docs/commit/37b4b74384bbac6e734e60e59d8ace624ec90a3d))
+
 ## [2.2.1](https://github.com/gexec/gexec-docs/compare/v2.2.0...v2.2.1) (2026-11-30)
 
 * **locks:** lock file maintenance ([#133](https://github.com/gexec/gexec-docs/issues/133)) ([d1424ba](https://github.com/gexec/gexec-docs/commit/d1424badd2a2f191fc523a6e4e50a6d6a00e2fae))
