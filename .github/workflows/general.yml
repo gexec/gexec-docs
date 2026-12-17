@@ -1,6 +1,6 @@
 ---
 # yaml-language-server: $schema=https://www.schemastore.org/github-workflow.json
-name: general
+name: General Checks
 
 "on":
   push:
@@ -15,6 +15,7 @@ permissions:
 
 jobs:
   general:
+    name: General Checks
     runs-on: ubuntu-latest
 
     steps:
@@ -24,11 +25,17 @@ jobs:
       - name: Install tools
         uses: jdx/mise-action@v5
 
-      - name: Install assets
-        run: npm install --ci
+      - name: Install deps
+        run: npm ci
 
-      - name: Build website
-        run: hugo --cleanDestinationDir --enableGitInfo --minify --gc
+      - name: Run lint
+        run: npm run lint
+
+      - name: Run fmt
+        run: npm run fmt
+
+      - name: Run build
+        run: npm run build
 
       - name: Deploy website
         env:
@@ -37,6 +44,6 @@ jobs:
         if: github.ref == 'refs/heads/master' && github.event_name == 'push'
         uses: South-Paw/action-netlify-cli@v2
         with:
-          args: deploy --prod --dir public/
+          args: deploy --prod --dir dist/
 
 ...

@@ -1,8 +1,9 @@
 {
-  "private": true,
   "name": "gexec-docs",
   "version": "0.0.0",
-  "description": "Assets for Gexec documentation",
+  "private": true,
+  "type": "module",
+  "description": "Website and documentation for Gexec",
   "homepage": "https://github.com/gexec/gexec-docs#readme",
   "license": "CC-BY-SA-4.0",
   "author": {
@@ -17,18 +18,37 @@
     "url": "https://github.com/gexec/gexec-docs/issues",
     "email": "thomas@webhippie.de"
   },
-  "config": {},
+  "scripts": {
+    "dev": "astro dev",
+    "preview": "astro preview",
+    "build": "astro build",
+    "package": "node -e \"require('fs').accessSync('dist/index.html')\" && tar -czf release.tar.gz -C dist .",
+    "lint": "astro check",
+    "fmt": "prettier --check .",
+    "fmt:fix": "prettier --write ."
+  },
   "dependencies": {
-    "autoprefixer": "10.7.1",
-    "bootstrap": "5.3.9",
-    "bootstrap-icons": "1.13.2",
-    "postcss": "8.5.35",
-    "postcss-cli": "12.0.0"
+    "@astrojs/sitemap": "3.7.8",
+    "@fortawesome/fontawesome-free": "7.3.1",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.5",
+    "astro": "7.5.2",
+    "tailwindcss": "4.3.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "prettier": "3.10.3",
+    "prettier-plugin-astro": "1.1.2",
+    "typescript": "6.0.3"
   },
   "keywords": [
     "gexec"
   ],
   "allowScripts": {
     "fsevents@2.3.3": true
+  },
+  "overrides": {
+    "css-what": "8.1.0",
+    "postcss-selector-parser": "7.2.1"
   }
 }

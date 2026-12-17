@@ -1,0 +1,71 @@
+---
+import "../styles/global.css";
+import MainMenu from "../components/MainMenu.astro";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const { title, description = "Generic execution platform for Ansible, OpenTofu and Terraform" } = Astro.props;
+const pageTitle = title ? `${title} · Gexec` : "Gexec";
+const current = Astro.url.pathname;
+const canonical = new URL(current, Astro.site);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="generator" content={Astro.generator} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <title>{pageTitle}</title>
+  </head>
+  <body class="bg-white text-zinc-900 antialiased dark:bg-zinc-950 dark:text-zinc-100">
+    <div class="flex min-h-screen flex-col">
+      <!-- Horizontal main menu: inline on large screens, collapsible on small ones -->
+      <header class="sticky top-0 z-10 border-b border-zinc-200 bg-white/90 backdrop-blur dark:border-zinc-800 dark:bg-zinc-950/90">
+        <div class="mx-auto max-w-6xl px-6">
+          <div class="flex h-14 items-center justify-between">
+            <a href="/" class="flex items-center gap-2 text-lg font-bold tracking-tight">
+              <img src="/favicon.svg" alt="" width="28" height="28" class="size-7" />
+              Gexec
+            </a>
+
+            <div class="hidden lg:block">
+              <MainMenu current={current} />
+            </div>
+
+            <details class="lg:hidden">
+              <summary
+                class="nav-summary flex cursor-pointer items-center gap-2 rounded-md px-3 py-2 text-sm font-medium text-zinc-600 hover:bg-zinc-100 dark:text-zinc-400 dark:hover:bg-zinc-800"
+              >
+                <i class="fa-solid fa-bars" aria-hidden="true"></i> Menu
+              </summary>
+              <div class="absolute inset-x-0 top-14 border-b border-zinc-200 bg-white px-6 py-3 dark:border-zinc-800 dark:bg-zinc-950">
+                <MainMenu current={current} />
+              </div>
+            </details>
+          </div>
+        </div>
+      </header>
+
+      <div class="min-w-0 flex-1">
+        <slot />
+      </div>
+
+      <footer class="border-t border-zinc-200 px-6 py-6 text-sm text-zinc-500 dark:border-zinc-800">
+        <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2">
+          <p>Copyright &copy; 2025 Gexec. All rights reserved.</p>
+          <p>Made with ❤️ in Germany</p>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+---
+import Base from "./Base.astro";
+import DocsNav from "../components/DocsNav.astro";
+import type { NavNode } from "../docs";
+
+interface Props {
+  title: string;
+  description?: string;
+  tree?: NavNode;
+}
+
+const { title, description, tree } = Astro.props;
+const current = Astro.url.pathname;
+---
+
+<Base title={title} description={description}>
+  <div class="mx-auto max-w-6xl px-6 lg:flex lg:gap-10">
+    {
+      tree && (
+        <aside class="py-4 lg:sticky lg:top-14 lg:max-h-[calc(100vh-3.5rem)] lg:w-60 lg:shrink-0 lg:self-start lg:overflow-x-hidden lg:overflow-y-auto lg:py-8">
+          <details class="group lg:hidden">
+            <summary class="nav-summary cursor-pointer rounded-md border border-zinc-200 px-3 py-2 text-sm font-medium dark:border-zinc-800">
+              {tree.title} navigation
+            </summary>
+            <div class="mt-3">
+              <DocsNav tree={tree} current={current} />
+            </div>
+          </details>
+          <div class="hidden lg:block">
+            <DocsNav tree={tree} current={current} />
+          </div>
+        </aside>
+      )
+    }
+
+    <main class="min-w-0 flex-1 py-6 lg:py-10">
+      <article
+        class="prose prose-zinc max-w-3xl dark:prose-invert prose-a:text-indigo-700 dark:prose-a:text-indigo-400 prose-pre:rounded-lg prose-pre:bg-zinc-900 prose-code:before:content-none prose-code:after:content-none prose-code:rounded prose-code:bg-zinc-100 prose-code:px-1 prose-code:py-0.5 prose-code:font-normal dark:prose-code:bg-zinc-800 prose-pre:prose-code:bg-transparent prose-pre:prose-code:p-0"
+      >
+        <slot />
+      </article>
+    </main>
+  </div>
+</Base>

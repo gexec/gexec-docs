@@ -1,0 +1,18 @@
+---
+import DocsNavList from "./DocsNavList.astro";
+import type { NavNode } from "../docs";
+
+interface Props {
+  tree: NavNode;
+  current: string;
+}
+
+const { tree, current } = Astro.props;
+---
+
+<nav aria-label="Documentation">
+  <p class="mb-2 px-3 text-xs font-semibold uppercase tracking-wider text-zinc-500">
+    {tree.title}
+  </p>
+  <DocsNavList nodes={[{ ...tree, title: "Overview", children: [] }, ...tree.children]} current={current} />
+</nav>

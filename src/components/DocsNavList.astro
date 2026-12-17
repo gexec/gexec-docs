@@ -1,0 +1,53 @@
+---
+import type { NavNode } from "../docs";
+
+interface Props {
+  nodes: NavNode[];
+  current: string;
+}
+
+const { nodes, current } = Astro.props;
+
+const link = "block rounded-md px-3 py-1.5 text-sm transition-colors";
+const idle =
+  "text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-zinc-100";
+const active =
+  "bg-indigo-600/10 font-medium text-indigo-700 dark:bg-indigo-400/10 dark:text-indigo-300";
+---
+
+<ul class="flex flex-col gap-0.5">
+  {
+    nodes.map((node) => {
+      const isCurrent = node.href === current;
+      if (node.children.length === 0) {
+        return (
+          <li>
+            <a href={node.href} aria-current={isCurrent ? "page" : undefined} class:list={[link, isCurrent ? active : idle]}>
+              {node.title}
+            </a>
+          </li>
+        );
+      }
+
+      // Groups stay open when the current page is the group or below it
+      const open = current.startsWith(node.href);
+      return (
+        <li>
+          <details open={open} class="group">
+            <summary class="nav-summary flex cursor-pointer items-center justify-between rounded-md">
+              <a href={node.href} aria-current={isCurrent ? "page" : undefined} class:list={[link, "flex-1", isCurrent ? active : idle]}>
+                {node.title}
+              </a>
+              <span class="inline-block shrink-0 px-2 text-zinc-400 transition-transform group-open:rotate-90" aria-hidden="true">
+                ›
+              </span>
+            </summary>
+            <div class="ml-3 border-l border-zinc-200 pl-2 dark:border-zinc-800">
+              <Astro.self nodes={node.children} current={current} />
+            </div>
+          </details>
+        </li>
+      );
+    })
+  }
+</ul>

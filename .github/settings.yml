@@ -3,7 +3,7 @@ repository:
   name: gexec-docs
   description: Documentation for the Gexec project
   homepage: https://gexec.eu
-  topics: gexec, docs, documentation, hugo
+  topics: gexec, docs, documentation, astro, tailwind
 
   private: false
   has_issues: true
@@ -48,7 +48,7 @@ rulesets:
         parameters:
           strict_required_status_checks_policy: true
           required_status_checks:
-            - context: general
+            - context: General Checks
               integration_id: 15368
     bypass_actors:
       - actor_id: 1
