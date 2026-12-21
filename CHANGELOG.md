@@ -1,5 +1,25 @@
 # Changelog
 
+## [2.3.0](https://github.com/gexec/gexec-docs/compare/v2.2.2...v2.3.0) (2026-12-21)
+
+* automated release update [skip ci] ([f059f9c](https://github.com/gexec/gexec-docs/commit/f059f9c75765e9c26fa7c54b3c1a26eeb8edb2f2))
+* **locks:** lock file maintenance ([#145](https://github.com/gexec/gexec-docs/issues/145)) ([dea1d71](https://github.com/gexec/gexec-docs/commit/dea1d719b403521d9b64c8de30d24b3373833b25))
+
+### Features
+
+* replaced hugo with astro website ([5da5490](https://github.com/gexec/gexec-docs/commit/5da54903618f273665a91d4b82ee613cddedec34))
+
+### Dependencies
+
+* **mise:** update dependency github:sass/dart-sass to v1.109.0 ([#142](https://github.com/gexec/gexec-docs/issues/142)) ([1db69b0](https://github.com/gexec/gexec-docs/commit/1db69b05b5a80a82c1aea7ee20b3b18097712274))
+* **mise:** update dependency hugo to v0.171.2 ([#140](https://github.com/gexec/gexec-docs/issues/140)) ([059dc58](https://github.com/gexec/gexec-docs/commit/059dc58deacf00bbb9d8677a807599443215d723))
+* **mise:** update dependency hugo to v0.172.0 ([#141](https://github.com/gexec/gexec-docs/issues/141)) ([d3dd0ef](https://github.com/gexec/gexec-docs/commit/d3dd0ef747f93eaa461d791752910eedcd90fa35))
+* **mise:** update dependency hugo to v0.172.1 ([#143](https://github.com/gexec/gexec-docs/issues/143)) ([21c90ad](https://github.com/gexec/gexec-docs/commit/21c90adca65bd0babe4cdac34aaebc8d38d00749))
+* **mise:** update dependency hugo to v0.172.2 ([#144](https://github.com/gexec/gexec-docs/issues/144)) ([a3c05be](https://github.com/gexec/gexec-docs/commit/a3c05be58aecfa1560f991e5c48145f74c2a7c7c))
+* **mise:** update dependency hugo to v0.172.3 ([#146](https://github.com/gexec/gexec-docs/issues/146)) ([0acb9b6](https://github.com/gexec/gexec-docs/commit/0acb9b6d6b95445a853f6da5bb0123308013ca0a))
+* **mise:** update dependency prek to v0.6.2 ([#150](https://github.com/gexec/gexec-docs/issues/150)) ([1f05e1e](https://github.com/gexec/gexec-docs/commit/1f05e1e39c043ee555c67b9705fbe17d24d73632))
+* **patch:** update dependency postcss to v8.5.35 ([#147](https://github.com/gexec/gexec-docs/issues/147)) ([b8cd478](https://github.com/gexec/gexec-docs/commit/b8cd4786570495a3cd98f5e77da2dfb257e36d10))
+
 ## [2.2.2](https://github.com/gexec/gexec-docs/compare/v2.2.1...v2.2.2) (2026-12-07)
 
 ### Dependencies
