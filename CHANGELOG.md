@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.3.1](https://github.com/gexec/gexec-docs/compare/v2.3.0...v2.3.1) (2026-12-28)
+
+### Dependencies
+
+* **patch:** update dependency astro to v7.5.3 ([#151](https://github.com/gexec/gexec-docs/issues/151)) ([f79e93f](https://github.com/gexec/gexec-docs/commit/f79e93fcb8393bf6e70a7774ab0caef935fc2f74))
+
 ## [2.3.0](https://github.com/gexec/gexec-docs/compare/v2.2.2...v2.3.0) (2026-12-21)
 
 * automated release update [skip ci] ([f059f9c](https://github.com/gexec/gexec-docs/commit/f059f9c75765e9c26fa7c54b3c1a26eeb8edb2f2))
